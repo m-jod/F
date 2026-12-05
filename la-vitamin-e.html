@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>فيتامين اي | شاورما | حمراء الأسد</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07070b;--bg2:#0e0e16;--card:rgba(255,255,255,.04);--ink:#f5f2f2;--muted:#a79ea2;--r:#ff2a44;--o:#ff8a1f;--line:rgba(255,255,255,.1);--glow:rgba(255,42,68,.55);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#fff6f3;--bg2:#ffffff;--card:rgba(255,255,255,.8);--ink:#1b0b0e;--muted:#6f5a5e;--line:rgba(120,20,30,.15);--glow:rgba(255,42,68,.25)}}
+:root[data-theme="light"]{--bg:#fff6f3;--bg2:#ffffff;--card:rgba(255,255,255,.8);--ink:#1b0b0e;--muted:#6f5a5e;--line:rgba(120,20,30,.15);--glow:rgba(255,42,68,.25)}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px);background:var(--bg)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:"Tajawal",Tahoma,system-ui,sans-serif;overflow-x:hidden;line-height:1.7}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(600px 400px at 85% 8%,var(--glow),transparent 70%),radial-gradient(500px 400px at 5% 60%,rgba(255,138,31,.18),transparent 70%);pointer-events:none;z-index:0}
+nav,.hero,section,footer,.strip{position:relative;z-index:1}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;background:color-mix(in srgb,var(--bg) 80%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.2rem}
+.lg{width:38px;height:38px;border-radius:12px 12px 12px 3px;background:linear-gradient(135deg,var(--r),var(--o));display:grid;place-items:center;font-size:1.7rem;font-style:italic;font-weight:900;color:#fff;box-shadow:0 0 22px var(--glow)}
+nav a{color:var(--ink);text-decoration:none;margin-inline-start:22px;font-size:.95rem;opacity:.85}
+.hero{display:block;text-align:center;padding:12vh 5vw 10vh;min-height:66vh}.hero p{margin-inline:auto}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);padding:6px 16px;border-radius:30px;font-size:.85rem;margin-bottom:18px}
+.pill i{width:8px;height:8px;border-radius:50%;background:#2dff88;box-shadow:0 0 10px #2dff88;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.3}}
+h1{font-size:clamp(2.4rem,7vw,4.6rem);line-height:1.15;font-weight:900}
+h1 em{font-style:normal;color:var(--r);text-shadow:0 0 14px var(--glow),0 0 40px var(--glow)}
+.hero p{color:var(--muted);margin:18px 0 28px;max-width:30em}
+.btn{display:inline-block;padding:14px 30px;border-radius:50px;background:linear-gradient(135deg,var(--r),var(--o));color:#fff;text-decoration:none;font-weight:700;box-shadow:0 0 30px var(--glow);transition:.3s}
+.btn:hover{transform:translateY(-3px) scale(1.03)}
+.btn.g{background:transparent;border:1px solid var(--line);color:var(--ink);box-shadow:none;margin-inline-start:10px}
+#cv{width:100%;height:min(70vh,560px);display:block;cursor:grab}
+.strip{overflow:hidden;border-block:1px solid var(--line);background:var(--bg2);padding:16px 0;direction:ltr}
+.strip div{display:flex;gap:46px;white-space:nowrap;width:max-content;animation:mq 26s linear infinite;font-weight:900;font-size:1.4rem;color:transparent;-webkit-text-stroke:1px var(--r)}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:9vh 5vw}
+h2{font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:900;margin-bottom:6px}h2 em{font-style:normal;color:var(--r);text-shadow:0 0 20px var(--glow)}
+.sub{color:var(--muted);margin-bottom:34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;perspective:1100px}
+.card{position:relative;padding:30px 24px;border-radius:24px;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(8px);transform-style:preserve-3d;transition:transform .15s ease-out,border-color .3s,box-shadow .3s;overflow:hidden}
+.card:before{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--mx,50%) var(--my,0%),var(--glow),transparent 60%);opacity:0;transition:opacity .3s}
+.card:hover{border-color:var(--r);box-shadow:0 0 34px var(--glow)}.card:hover:before{opacity:.5}
+.card>*{position:relative;transform:translateZ(30px)}
+.num{font-size:3.4rem;font-weight:900;line-height:1;color:transparent;-webkit-text-stroke:1px var(--r);transform:translateZ(60px)}
+.card h3{font-size:1.4rem;margin:12px 0 4px}.card p{color:var(--muted);font-size:.92rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;text-align:center}
+.stat{padding:26px 10px;border-radius:22px;background:var(--card);border:1px solid var(--line)}
+.stat b{display:block;font-size:2.4rem;font-weight:900;color:var(--o);text-shadow:0 0 24px rgba(255,138,31,.5)}.stat span{color:var(--muted);font-size:.9rem}
+.loc{padding:40px 24px;border-radius:30px;text-align:center;border:1px solid var(--r);background:linear-gradient(160deg,rgba(255,42,68,.18),transparent 70%),var(--bg2);box-shadow:0 0 50px var(--glow)}
+.loc h2{margin-bottom:10px}.loc p{color:var(--muted);margin-bottom:24px}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .8s}.rv.on{opacity:1;transform:none}
+footer{text-align:center;padding:30px;color:var(--muted);font-size:.85rem}
+@media(max-width:800px){.hero{grid-template-columns:1fr;text-align:center}.hero p{margin-inline:auto}#cv{order:-1;height:340px}nav a{display:none}.btn.g{margin:10px 0 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+.tabs{display:flex;gap:10px;overflow-x:auto;padding:16px 14px 20px;margin:-8px -14px 6px}
+.tab{flex:none;padding:10px 20px;border-radius:30px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer;transition:.25s}
+.tab.on{background:linear-gradient(135deg,var(--r),var(--o));border-color:transparent;color:#fff;box-shadow:0 4px 14px rgba(255,42,68,.4)}
+.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:4px 26px}
+.it{display:flex;justify-content:space-between;gap:10px;padding:13px 2px;border-bottom:1px dashed var(--line);font-weight:700}
+.it b{color:var(--o);white-space:nowrap}.note{color:var(--muted);font-size:.85rem;margin-top:16px}
+#em{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;z-index:20;background:linear-gradient(90deg,var(--o),var(--r));box-shadow:0 0 12px var(--r)}
+.fab{position:fixed;z-index:15;inset-inline-start:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));padding:14px 22px;border-radius:50px;background:linear-gradient(135deg,var(--r),var(--o));color:#fff;font-weight:900;text-decoration:none;box-shadow:0 6px 18px rgba(255,42,68,.45)}
+h1 em{animation:fk 4s infinite}
+@keyframes fk{0%,18%,22%,62%,100%{opacity:1}20%,60%{opacity:.5}}
+.dw{perspective:1100px;margin-top:54px}
+.deck{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .15s ease-out}
+.dc{width:190px;padding:24px 16px;border-radius:24px;background:var(--card);border:1px solid var(--r);box-shadow:0 0 34px var(--glow),inset 0 0 30px rgba(255,42,68,.12);backdrop-filter:blur(10px);display:flex;flex-direction:column;gap:2px}
+.dc:nth-child(1){transform:translateZ(30px) rotateY(10deg)}.dc:nth-child(2){transform:translateZ(90px) translateY(-14px)}.dc:nth-child(3){transform:translateZ(30px) rotateY(-10deg)}
+.dc small{color:var(--muted);font-weight:700}.dc b{font-size:3.6rem;line-height:1.1;font-weight:900;color:var(--o);text-shadow:0 0 26px rgba(255,138,31,.7)}.dc span{font-size:.85rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<canvas id="em"></canvas><div id="bar"></div>
+<a class="fab" href="tel:0543544314">اتصل الآن</a>
+<nav><div class="logo"><div class="lg">e</div>فيتامين اي</div><div><a href="#menu">المنيو</a><a href="#why">ليش نحن</a><a href="#loc">الموقع</a></div></nav>
+
+<header class="hero">
+  <div>
+    <span class="pill"><i></i>مفتوح 24 ساعة · حمراء الأسد</span>
+    <h1>جوعك ما يعرف <em>وقت</em></h1>
+    <p>شاورما على الفحم، بيتزا، بروست، كريب، وعصائر طبيعية وآيس كريم. كل شيء طازج وسخن في أي ساعة من ليل أو نهار.</p>
+    <a class="btn" href="#menu">استعرض المنيو</a><a class="btn g" href="tel:0543544314">اتصل بنا</a>
+  </div>
+</header>
+
+<div class="strip"><div><span>SHAWARMA</span><span>PIZZA</span><span>BROAST</span><span>JUICE</span><span>24/7</span><span>SHAWARMA</span><span>PIZZA</span><span>BROAST</span><span>JUICE</span><span>24/7</span></div></div>
+
+<section id="menu">
+  <h2 class="rv">منيو <em>فيتامين</em></h2><p class="sub rv">اختر القسم وشوف الأصناف</p>
+  <div class="tabs" id="tabs"></div>
+  <div class="card" id="panel"><div class="items" id="items"></div><p class="note">الأسعار بالريال السعودي.</p></div>
+</section>
+
+<section id="why">
+  <h2 class="rv">ليش <em>فيتامين اي</em>؟</h2><p class="sub rv">أربع أسباب تخليك ترجع</p>
+  <div class="stats">
+    <div class="stat rv"><b>24/7</b><span>مفتوح كل ساعة</span></div>
+    <div class="stat rv"><b>+12</b><span>قسم في المنيو</span></div>
+    <div class="stat rv"><b>20–40</b><span>ر.س متوسط الوجبة</span></div>
+    <div class="stat rv"><b>🔥</b><span>طازج ومحضّر قدامك</span></div>
+  </div>
+</section>
+
+<section id="loc">
+  <div class="loc rv">
+    <h2>تعال <em>زورنا</em></h2>
+    <p>فيتامين اي، فرع حمراء الأسد، المدينة المنورة<br>الطلب سريع وسفري · للطلب اتصل على ‎054 354 4314</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/8DJNNgf1dLvi5D586">افتح الموقع في خرائط قوقل</a><a class="btn g" href="tel:0543544314">اتصل: ‎054 354 4314</a>
+  </div>
+</section>
+<footer>© فيتامين اي · نسخة تجريبية<br>تصميم وتطوير: <b style="color:var(--ink)">ماجد الحربي</b> · <a href="tel:0570534736" style="color:var(--o);text-decoration:none">‎0570534736</a></footer>
+
+<script>
+
+var MENU=[
+['الشاورما',[['بانشكا فحم','15'],['صحن عربي صغير','12 · 13'],['صحن عربي وسط','18 · 20'],['صحن عربي كبير','25 · 27'],['صحن عائلي','80'],['كلوب شاورما صغير','8 · 10'],['كلوب شاورما كبير','10 · 12'],['صاروخ صاج أحمر','9 · 10'],['صاروخ صاج أبيض','9 · 10'],['ساندويتش كبير','9 · 10'],['ساندويتش صغير','7 · 8'],['ساندويتش شاورما شامي','6 · 7'],['الشرقي فحم','10'],['صحن تفاويض بالفحم','24']],'السعر: فحم · تنوري'],
+['كريب شاورما',[['كريب شاورما تنوري','14'],['كريب شاورما فحم','14'],['كريب مشكل زنجر','14'],['كريب لحم','16']]],
+['البيتزا',[['عش البلبل','8 · 17 · 25'],['خضار','8 · 18 · 24'],['فلافل خضار','8 · 19 · 25'],['لينة زيتون','8 · 18 · 24'],['نوتيلا','8 · 21 · 24'],['مارجريتا','10 · 20 · 26'],['سوبر أجبان','10 · 21 · 27'],['دجاج خضار','10 · 22 · 28'],['بيبروني','10 · 20 · 26'],['تونة','10 · 22 · 30'],['سوبر سوبريم','10 · 24 · 30'],['رانش','12 · 21 · 27'],['شاورما دجاج','12 · 24 · 30'],['الفصول الأربعة','12 · 24 · 30']],'السعر: صغير · وسط · كبير'],
+['البروست',[['بروست عادي','11 · 19'],['بروست حراق','11 · 19']],'السعر: ربع · نصف'],
+['السحب والبرجر',[['برجر دجاج','8'],['برجر لحم','8'],['برجر شاورما','10'],['برجر استربس','10'],['برجر زنجر','10'],['بروش دجاج','10'],['كلوب','15'],['ساندويتش مسحب','9'],['صحن مسحب عادي 7 قطع','16'],['صحن مسحب عادي 10 قطع','22'],['صحن مسحب حراق 7 قطع','16'],['صحن مسحب حراق 10 قطع','22']]],
+['الفطور',[['ساندويتش كبدة','4'],['ساندويتش تونة','4'],['ساندويتش مليس','3'],['ساندويتش شكشوكة','3'],['ساندويتش دجاج فاهيتا','4'],['ساندويتش حلاوة ومربى','2'],['ساندويتش بيض مسلوق','2'],['صحن شكشوكة','8'],['صحن دجاج فاهيتا','12'],['صحن لحمة','12'],['صحن مجبّنة','15'],['صحن فلافل صغير','15'],['صحن فلافل وسط','20'],['صحن فلافل جامبو','30'],['ساندويتش فلافل عادي','4'],['ساندويتش فلافل سوبر','6'],['حبات فلافل (6 حبات)','1']]],
+['المدورات',[['مدور دجاج بالجبنة','6'],['مدور شكشوكة بالجبنة','6'],['مدور تونة بالجبنة','5'],['مدور كبدة بالجبنة','7'],['بوكس كيك 8 حبات مدور','32']]],
+['البطاطس',[['بطاطس عادي','6'],['بطاطس مبهر','8'],['بطاطس جبنة','8'],['بطاطس صوصات','8'],['ودجز','9'],['كرسبي','9'],['ودجز جبن','11'],['كرسبي جبن','11']]],
+['الصوصات',[['صوص جبنة شيدر','1'],['صوص فيتامين الحراق','2'],['صوص رانش','2'],['صوص باربيكيو','2'],['صوص فرنسي','2']]],
+['العصائر',[['كوكتيل'],['طبقات'],['فراولة'],['مانجو'],['أفوكادو'],['رمان'],['ليمون نعناع'],['كيوي']]],
+['سويت شيك وسلاش',[['سويت شيك'],['عالم سلاش'],['خلطات البوفة'],['مكس العصائر']]],
+['الفيتامين',[['عصائر فيتاميني','15'],['الركن الإسطنبولي','12'],['خلطات الدايت','8'],['تركيبة روقان'],['القوة الطبيعية'],['سلطة الفواكه']]],
+['الآيس كريم',[['آيس كريم صغير','5'],['آيس كريم كبير','8'],['آيس كريم فواكه','9'],['ساندويتش آيس كريم','6'],['ميلك شيك','10']]],
+['وجبة الأطفال',[['وجبة الأطفال (برجر لحم أو دجاج)','12']]]];
+var tabs=document.getElementById('tabs'),items=document.getElementById('items');
+function show(i){[].forEach.call(tabs.children,function(b,j){b.classList.toggle('on',i===j)});
+  items.innerHTML=(MENU[i][2]?'<div class="it" style="grid-column:1/-1;color:var(--muted)"><span>'+MENU[i][2]+'</span></div>':'')+MENU[i][1].map(function(x){return '<div class="it"><span>'+x[0]+'</span>'+(x[1]?'<b>'+x[1]+' ر.س</b>':'')+'</div>'}).join('')}
+MENU.forEach(function(m,i){var b=document.createElement('button');b.className='tab';b.textContent=m[0];b.onclick=function(){show(i)};tabs.appendChild(b)});
+show(0);
+document.querySelectorAll('.card').forEach(function(c){
+  function mv(x,y){var r=c.getBoundingClientRect(),px=(x-r.left)/r.width,py=(y-r.top)/r.height;
+    c.style.setProperty('--mx',px*100+'%');c.style.setProperty('--my',py*100+'%');
+    c.style.transform='rotateY('+(-(px-.5)*24)+'deg) rotateX('+((py-.5)*24)+'deg) scale(1.03)'}
+  c.addEventListener('mousemove',function(e){mv(e.clientX,e.clientY)});
+  c.addEventListener('touchmove',function(e){mv(e.touches[0].clientX,e.touches[0].clientY)},{passive:true});
+  ['mouseleave','touchend'].forEach(function(ev){c.addEventListener(ev,function(){c.style.transform=''})});
+});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+(function(){
+  var c=document.getElementById('em'),bar=document.getElementById('bar');
+  addEventListener('scroll',function(){var m=document.documentElement.scrollHeight-innerHeight;bar.style.width=(m>0?scrollY/m*100:0)+'%'},{passive:true});
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  var x=c.getContext('2d'),w,h,P=[],d=Math.min(devicePixelRatio||1,2);
+  function rs(){w=c.width=innerWidth*d;h=c.height=innerHeight*d}rs();addEventListener('resize',rs);
+  function mk(i){return{x:Math.random()*w,y:i?Math.random()*h:h+10,r:(Math.random()*2.2+.6)*d,v:(Math.random()*.9+.3)*d,dx:(Math.random()-.5)*.5*d,a:Math.random()*.6+.35,hue:Math.random()*32+4}}
+  for(var i=0;i<80;i++)P.push(mk(true));
+  (function loop(){requestAnimationFrame(loop);x.clearRect(0,0,w,h);
+    P.forEach(function(p,k){p.y-=p.v;p.x+=p.dx+Math.sin(p.y*.012)*.4*d;
+      x.beginPath();x.fillStyle='hsla('+p.hue+',100%,55%,'+(p.a*Math.max(p.y/h,0))+')';x.arc(p.x,p.y,p.r,0,6.283);x.fill();
+      if(p.y<-10)P[k]=mk(false)})})();
+})();
+</script>
+</body>
+</html>
